@@ -1,12 +1,19 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google tag (Google Tag Manager container) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJM7JKC7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Raagavan Kumar — Entrepreneur, Founder &amp; CEO</title>
     <meta
       name="description"
-      content="Official personal website and entity home of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital."
+      content="Official website of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital. Biography, photo, ventures and press."
     />
     <meta name="author" content="Raagavan Kumar" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -21,12 +28,15 @@
     <meta property="og:title" content="Raagavan Kumar — Entrepreneur, Founder &amp; CEO" />
     <meta
       property="og:description"
-      content="Official personal website and entity home of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital."
+      content="Official website of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital. Biography, photo, ventures and press."
     />
     <meta
       property="og:image"
-      content="https://raagavankumar.com/images/RAAGAVAN_PIC.webp"
+      content="https://raagavankumar.com/images/raagavan-kumar-social.jpg"
     />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
       content="Raagavan Kumar, Founder and CEO of RAKA TRADING - F.Z.E"
@@ -38,11 +48,11 @@
     <meta name="twitter:title" content="Raagavan Kumar — Entrepreneur, Founder &amp; CEO" />
     <meta
       name="twitter:description"
-      content="Official personal website and entity home of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital."
+      content="Official website of Raagavan Kumar, UAE-based entrepreneur and Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital. Biography, photo, ventures and press."
     />
     <meta
       name="twitter:image"
-      content="https://raagavankumar.com/images/RAAGAVAN_PIC.webp"
+      content="https://raagavankumar.com/images/raagavan-kumar-social.jpg"
     />
     <meta
       name="twitter:image:alt"
@@ -74,14 +84,15 @@
             "@id": "https://raagavankumar.com/#website",
             "url": "https://raagavankumar.com/",
             "name": "Raagavan Kumar",
-            "description": "Official personal website and entity home of Raagavan Kumar, entrepreneur based in the United Arab Emirates and Founder & CEO of RAKA TRADING - F.Z.E and RAHA Digital (RAKA Digital Solutions).",
+            "description": "Official website of Raagavan Kumar, entrepreneur based in the United Arab Emirates and Founder & CEO of RAKA TRADING - F.Z.E and RAHA Digital (RAKA Digital Solutions).",
             "inLanguage": "en",
             "about": {
               "@id": "https://raagavankumar.com/#person"
             },
             "publisher": {
               "@id": "https://raagavankumar.com/#person"
-            }
+            },
+            "alternateName": "raagavankumar.com"
           },
           {
             "@type": "ProfilePage",
@@ -95,22 +106,33 @@
               "@id": "https://raagavankumar.com/#person"
             },
             "primaryImageOfPage": {
-              "@type": "ImageObject",
-              "url": "https://raagavankumar.com/images/RAAGAVAN_PIC.webp"
+              "@id": "https://raagavankumar.com/#portrait"
             },
             "inLanguage": "en",
             "dateCreated": "2026-12-05T00:00:00+04:00",
-            "dateModified": "2026-12-18T10:00:00+04:00"
+            "dateModified": "2026-12-19T22:00:00+04:00"
           },
           {
             "@type": "Person",
             "@id": "https://raagavankumar.com/#person",
             "name": "Raagavan Kumar",
+            "givenName": "Raagavan",
+            "familyName": "Kumar",
+            "alternateName": [
+              "Raagavan",
+              "itz_raags"
+            ],
             "url": "https://raagavankumar.com/",
-            "image": "https://raagavankumar.com/images/RAAGAVAN_PIC.webp",
+            "mainEntityOfPage": {
+              "@id": "https://raagavankumar.com/#profilepage"
+            },
+            "image": {
+              "@id": "https://raagavankumar.com/#portrait"
+            },
             "email": "mailto:raagavan@raka.ae",
             "jobTitle": "Founder & CEO",
             "description": "Raagavan Kumar is an entrepreneur based in the United Arab Emirates. As Founder and CEO of RAKA TRADING - F.Z.E in Ajman and RAHA Digital (RAKA Digital Solutions) in Dubai, his work spans industrial trading, digital solutions, web development, and Generative AI.",
+            "disambiguatingDescription": "UAE-based Founder and CEO of RAKA TRADING - F.Z.E and RAHA Digital. The name is spelled Raagavan, not Raghavan.",
             "address": {
               "@type": "PostalAddress",
               "addressCountry": "AE",
@@ -124,28 +146,10 @@
             },
             "worksFor": [
               {
-                "@type": "Organization",
-                "name": "RAKA TRADING - F.Z.E",
-                "url": "https://raka.ae"
+                "@id": "https://raka.ae/#organization"
               },
               {
-                "@type": "Organization",
-                "name": "RAHA Digital",
-                "alternateName": "RAKA Digital Solutions",
-                "url": "https://rahadigital.online"
-              }
-            ],
-            "founder": [
-              {
-                "@type": "Organization",
-                "name": "RAKA TRADING - F.Z.E",
-                "url": "https://raka.ae"
-              },
-              {
-                "@type": "Organization",
-                "name": "RAHA Digital",
-                "alternateName": "RAKA Digital Solutions",
-                "url": "https://rahadigital.online"
+                "@id": "https://rahadigital.online/#organization"
               }
             ],
             "award": [
@@ -192,6 +196,50 @@
             ]
           },
           {
+            "@type": "ImageObject",
+            "@id": "https://raagavankumar.com/#portrait",
+            "url": "https://raagavankumar.com/images/RAAGAVAN_PIC.webp",
+            "contentUrl": "https://raagavankumar.com/images/RAAGAVAN_PIC.webp",
+            "width": 1530,
+            "height": 1530,
+            "caption": "Raagavan Kumar, Founder and CEO of RAKA TRADING - F.Z.E",
+            "representativeOfPage": true,
+            "about": {
+              "@id": "https://raagavankumar.com/#person"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://raka.ae/#organization",
+            "name": "RAKA TRADING - F.Z.E",
+            "url": "https://raka.ae",
+            "description": "Industrial supply and trading company based in Ajman, United Arab Emirates.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "Ajman",
+              "addressCountry": "AE"
+            },
+            "founder": {
+              "@id": "https://raagavankumar.com/#person"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://rahadigital.online/#organization",
+            "name": "RAHA Digital",
+            "alternateName": "RAKA Digital Solutions",
+            "url": "https://rahadigital.online",
+            "description": "Digital services company based in Dubai, United Arab Emirates.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "Dubai",
+              "addressCountry": "AE"
+            },
+            "founder": {
+              "@id": "https://raagavankumar.com/#person"
+            }
+          },
+          {
             "@type": "FAQPage",
             "@id": "https://raagavankumar.com/#faq",
             "url": "https://raagavankumar.com/#faq",
@@ -212,10 +260,18 @@
               },
               {
                 "@type": "Question",
+                "name": "Is it Raagavan Kumar or Raghavan Kumar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The correct spelling is Raagavan Kumar, with a double “a” after the R and no “h”. It is not a misspelling of Raghavan Kumar, which is a different spelling used by other people. This website is the official site of Raagavan Kumar, the UAE-based Founder and CEO of RAKA TRADING - F.Z.E and RAHA Digital."
+                }
+              },
+              {
+                "@type": "Question",
                 "name": "What companies does Raagavan Kumar lead?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Raagavan Kumar is the Founder and CEO of RAKA TRADING - F.Z.E in Ajman, UAE, an industrial supply and trading company, and Founder and CEO of RAHA Digital (RAKA Digital Solutions) in Dubai, UAE, a digital solutions, web development, and Generative AI services firm."
+                  "text": "Raagavan Kumar is the Founder and CEO of RAKA TRADING - F.Z.E in Ajman, United Arab Emirates, which supplies industrial bearings, belts, copper winding wire, and industrial handwash, and Founder and CEO of RAHA Digital (RAKA Digital Solutions) in Dubai, United Arab Emirates, specializing in digital solutions, web development, and Generative AI."
                 }
               },
               {
@@ -223,7 +279,7 @@
                 "name": "What is Raagavan Kumar's educational background and recognition?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Raagavan Kumar holds a Bachelor of Commerce (B.Com.) in Accounting and Finance from SRM Institute of Science and Technology (SRM University, 2025) and is pursuing an MBA in Global Business at Lincoln University (2025 – Present). In 2026, he was named a Startup Founder CEO of the Year Award Finalist at Startup CEO Award 2026."
+                  "text": "Raagavan Kumar earned a Bachelor of Commerce (B.Com.) in Accounting & Finance from SRM Institute of Science and Technology (SRM University) in 2025 and is pursuing an MBA in Global Business at Lincoln University (2025 – Present). In 2026, he was named a Startup Founder CEO of the Year Award Finalist at Startup CEO Award 2026."
                 }
               }
             ]
@@ -1502,7 +1558,7 @@
 
             <p class="hero-lead">
               Raagavan Kumar is an entrepreneur based in the United Arab Emirates who serves as
-              Founder and CEO of RAKA TRADING - F.Z.E in Ajman and Founder of RAHA Digital
+              Founder and CEO of RAKA TRADING - F.Z.E in Ajman and of RAHA Digital
               (RAKA Digital Solutions) in Dubai.
             </p>
 
@@ -1518,16 +1574,18 @@
               <div class="portrait-frame">
                 <img
                   src="./images/RAAGAVAN_PIC.webp"
+                  srcset="./images/raagavan-kumar-480.webp 480w, ./images/raagavan-kumar-800.webp 800w, ./images/RAAGAVAN_PIC.webp 1530w"
+                  sizes="(min-width: 440px) 390px, calc(100vw - 3rem)"
                   alt="Raagavan Kumar, Founder and CEO of RAKA TRADING - F.Z.E"
-                  width="1024"
-                  height="1024"
+                  width="1530"
+                  height="1530"
                   fetchpriority="high"
                   decoding="async"
                   referrerpolicy="no-referrer"
                 />
               </div>
               <figcaption class="portrait-caption">
-                Raagavan Kumar — Founder &amp; CEO of RAKA TRADING - F.Z.E and Founder of RAHA Digital (RAKA Digital Solutions).
+                Raagavan Kumar — Founder &amp; CEO of RAKA TRADING - F.Z.E and RAHA Digital (RAKA Digital Solutions).
               </figcaption>
             </figure>
           </div>
@@ -1537,7 +1595,7 @@
         <aside aria-labelledby="quick-facts-heading" class="dossier-card quick-facts">
           <div class="card-header">
             <h2 id="quick-facts-heading" class="card-title-serif">Quick Facts</h2>
-            <span class="card-meta">Verified Entity Summary</span>
+            <span class="card-meta">Profile Summary</span>
           </div>
 
           <dl class="facts-list">
@@ -1547,9 +1605,16 @@
             </div>
 
             <div class="fact-row">
+              <dt class="fact-term">Name Spelling</dt>
+              <dd class="fact-def">
+                Raagavan, with a double &ldquo;a&rdquo; and no &ldquo;h&rdquo; (not Raghavan)
+              </dd>
+            </div>
+
+            <div class="fact-row">
               <dt class="fact-term">Roles</dt>
               <dd class="fact-def">
-                Founder &amp; CEO, RAKA TRADING - F.Z.E; Founder, RAHA Digital (RAKA Digital Solutions)
+                Founder &amp; CEO, RAKA TRADING - F.Z.E; Founder &amp; CEO, RAHA Digital (RAKA Digital Solutions)
               </dd>
             </div>
 
@@ -2196,6 +2261,16 @@
                   Raagavan Kumar is an entrepreneur based in the United Arab Emirates whose work
                   spans industrial supply, commercial trading, digital solutions, web development,
                   digital marketing, and Generative AI across Ajman and Dubai.
+                </dd>
+              </div>
+
+              <div class="faq-item">
+                <dt class="faq-question">Is it Raagavan Kumar or Raghavan Kumar?</dt>
+                <dd class="faq-answer">
+                  The correct spelling is Raagavan Kumar, with a double &ldquo;a&rdquo; after the R and
+                  no &ldquo;h&rdquo;. It is not a misspelling of Raghavan Kumar, which is a different
+                  spelling used by other people. This website is the official site of Raagavan Kumar,
+                  the UAE-based Founder and CEO of RAKA TRADING - F.Z.E and RAHA Digital.
                 </dd>
               </div>
 
